@@ -1,0 +1,35 @@
+# Игнорируем скрытые файлы и папки
+.*
+!.gitignore
+!.gitattributes
+
+# Папки пользователей Windows
+AppData/
+Cookies/
+Local Settings/
+NetHood/
+PrintHood/
+Recent/
+SendTo/
+Templates/
+
+# Специальные файлы Windows
+NTUSER.DAT
+*.regtrans-ms
+*.LOG*
+*.ini
+
+# Другие системные папки
+3D Objects/
+Contacts/
+Documents/
+Downloads/
+Favorites/
+Links/
+Music/
+OneDrive/
+Pictures/
+Saved Games/
+Searches/
+Videos/
+YandexDisk/
